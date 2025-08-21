@@ -1,0 +1,300 @@
+/* 
+colors=>
+-primary:#3163f0
+-secondr:#9f9f9f
+-background:#c0cded #becbeb #a684db
+-section-background:#ededed
+*/
+/* main style */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 100%;
+    height: 122vh;
+    background: #A684DB;
+    background: linear-gradient(91deg, rgba(166, 132, 219, 1) 0%, rgba(190, 203, 235, 1) 20%, rgba(192, 205, 237, 1) 28%);
+    font-family: "Outfit", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    width: 80%;
+    height: 90%;
+    background-color: #ededed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0;
+    border-radius: 20px;
+}
+.container{
+    width: 80%;}
+    /* nav-bar */
+nav{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+.logo{
+    font-size: 22px;
+    font-weight: 1000;
+}
+.lists{
+    padding-right: 200px;
+    
+}
+.list{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: initial;
+    font-weight: 700;
+}
+.list a:hover{
+    color: #3163f0;
+    transition: 0.3s;
+}
+.activ-nav-btn{
+    color: #3163f0;
+}
+.log , .activ-btn {
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 900;
+}
+.activ-btn , .active-content-btn{
+    background-color: #3163f0;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+}
+.img-1{
+    width: 350px;
+    padding-top: 70px;
+}
+.left-section{
+    margin-top: 100px;
+}
+span{
+    color: #9f9f9f;
+    font-size: 10px;
+}
+.pra-1{
+    font-size: 70px;
+    font-weight:600 ;
+    margin: 10px 0;
+    line-height: 65px;
+}
+.pra-2{
+    font-size: larger;
+    font-weight: 500;
+    padding-top: 30px;
+}
+.border-contant-btn{
+    padding: 10px 20px;
+    border-radius: 8px;
+    color:black;
+    cursor: pointer;
+    font-weight: 700;
+}
+.content-btn{
+    padding-top: 50px;
+}
+footer{
+    text-align: center;
+    padding-top: 100px;
+}
+.footer-up{
+    font-size: larger;
+    font-weight: 600;
+    opacity: 0.7;
+}
+.footer-down{
+    padding-top: 40px;
+    font-size: 25px;
+    word-spacing: 50px;
+}
+.fa-facebook:hover{
+    color: #3b5998;
+    transition: 0.3s;
+}
+.fa-instagram:hover{
+    color: #e1306c;
+    transition: 0.3s;
+}
+.fa-x-twitter:hover{
+    color: #1da1f2;
+    transition: 0.3s;
+}
+.fa-linkedin:hover{
+    color: #0077b5;
+    transition: 0.3s;
+}
+
+/* ...existing code... */
+
+/* Responsive Design */
+
+/* موبايل */
+@media (max-width: 600px) {
+    main {
+        height: auto;
+        padding: 20px 0;
+    }
+    section {
+        width: 98%;
+        height: auto;
+        flex-direction: column;
+        border-radius: 10px;
+        padding: 10px 0;
+    }
+    .container {
+        width: 98%;
+    }
+    nav {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        padding-top: 10px;
+    }
+    .lists {
+        padding-right: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .list {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    .logo {
+        font-size: 18px;
+    }
+    .content {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .img-1 {
+        width: 90vw;
+        max-width: 300px;
+        padding-top: 20px;
+    }
+    .left-section {
+        margin-top: 30px;
+        text-align: center;
+    }
+    .pra-1 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+    .pra-2 {
+        font-size: 16px;
+        padding-top: 15px;
+    }
+    .content-btn {
+        padding-top: 20px;
+    }
+    footer {
+        padding-top: 40px;
+    }
+    .footer-down {
+        font-size: 18px;
+        word-spacing: 20px;
+        padding-top: 20px;
+    }
+}
+
+/* تابلت */
+@media (min-width: 601px) and (max-width: 1024px) {
+    main {
+        height: auto;
+        padding: 30px 0;
+    }
+    section {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+        border-radius: 15px;
+        padding: 20px 0;
+    }
+    .container {
+        width: 95%;
+    }
+    nav {
+        flex-direction: row;
+        height: auto;
+        padding-top: 15px;
+    }
+    .lists {
+        padding-right: 50px;
+    }
+    .list {
+        gap: 25px;
+    }
+    .logo {
+        font-size: 20px;
+    }
+    .content {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    .img-1 {
+        width: 350px;
+        padding-top: 30px;
+    }
+    .left-section {
+        margin-top: 40px;
+        text-align: center;
+    }
+    .pra-1 {
+        font-size: 48px;
+        line-height: 50px;
+    }
+    .pra-2 {
+        font-size: 18px;
+        padding-top: 20px;
+    }
+    .content-btn {
+        padding-top: 30px;
+    }
+    footer {
+        padding-top: 60px;
+    }
+    .footer-down {
+        font-size: 20px;
+        word-spacing: 30px;
+        padding-top: 25px;
+    }
+}
+
+/* ...existing code... */
+
+/* شاشات كبيرة */
+
+
+
+
+
+
+
+
